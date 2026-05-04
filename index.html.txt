@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KIVOX | ECOBOT</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #e8fff1, #c4f7d4);
+      color: #0d3b2e;
+    }
+
+    header {
+      background: #0d3b2e;
+      color: white;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+      font-style: italic;
+      color: #b6ffcf;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 25px;
+      width: 420px;
+      box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h2 {
+      font-size: 30px;
+      margin-top: 0;
+      color: #0d3b2e;
+    }
+
+    .card p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .features {
+      margin-top: 15px;
+    }
+
+    .features li {
+      margin: 8px 0;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 20px;
+      background: #00b15d;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #008a49;
+    }
+
+    footer {
+      background: #0d3b2e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    .contact {
+      margin-top: 15px;
+      background: #eafff2;
+      padding: 15px;
+      border-radius: 12px;
+      border-left: 6px solid #00b15d;
+    }
+
+    .contact a {
+      color: #007a3d;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .logo {
+      font-size: 55px;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    @media(max-width: 600px) {
+      .card {
+        width: 90%;
+      }
+      header h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>KIVOX</h1>
+    <p>“Ecobot: abre al futuro, cierra la contaminación”</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="logo">🌱</div>
+      <h2>ECOBOT</h2>
+      <p>
+        ECOBOT es un basurero automático inteligente diseñado para mantener tu entorno limpio
+        y reducir la contaminación. Con sensor de movimiento, se abre sin contacto para mayor higiene.
+      </p>
+
+      <ul class="features">
+        <li>✅ Basurero automático inteligente</li>
+        <li>✅ Sensor de movimiento (sin contacto)</li>
+        <li>✅ Amigable con el medio ambiente</li>
+        <li>✅ Más higiene y menos bacterias</li>
+      </ul>
+
+      <a class="btn" href="tel:9131080023">📞 Llamar ahora</a>
+    </div>
+
+    <div class="card">
+      <h2>Contacto</h2>
+      <div class="contact">
+        <p><b>📱 Teléfono:</b> <a href="tel:9131080023">9131080023</a></p>
+        <p><b>📷 Instagram:</b> <a href="https://instagram.com/Kivox_14" target="_blank">@Kivox_14</a></p>
+      </div>
+
+      <h2 style="margin-top:20px;">¿Por qué ECOBOT?</h2>
+      <p>
+        Porque el futuro necesita soluciones inteligentes. Con ECOBOT reduces el contacto con basura,
+        mantienes tu casa limpia y ayudas al planeta.
+      </p>
+
+      <a class="btn" href="https://instagram.com/Kivox_14" target="_blank">🌍 Ver Instagram</a>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 KIVOX | ECOBOT - Tecnología verde para un planeta mejor 🌎
+  </footer>
+
+</body>
+</html>
